@@ -61,19 +61,19 @@ These differences are not necessarily predictive of future stock market performa
 
 ### Power BI Report
 
-[Download the Power BI project file (.pbix)](Stock Sentiment v Results Tracker.pbix)
+[Download the Power BI project file (.pbix)](Stock%20Sentiment%20v%20Results%20Tracker.pbix)
 
 **Requirements:** Microsoft Power BI Desktop is required to open the PBIX file.
 
 ### Python Code
 
-[View the Python Notebook](Financial_Data_Collection.ipynb)
+[View the Python Notebook](Yahoo_Healthcare_Stock_Pull.ipynb)
 
 Python Notebook documenting the development of financial data collection and API integration.
 
 ### AI Agent Instructions
 
-[View the AI Agent Instructions](AI_Agent_Instructions.md)
+[View the AI Agent Instructions](Sentiment Agent Instructions.docx)
 
 Reusable instructions for collecting financial news articles, performing AI-based sentiment analysis, and generating a structured dataset for Power BI.
 
