@@ -73,14 +73,14 @@ Python Notebook documenting the development of financial data collection and API
 
 ### AI Agent Instructions
 
-[View the AI Agent Instructions](Sentiment Agent Instructions.docx)
+[View the AI Agent Instructions](Sentiment%20Agent%20Instructions.docx)
 
 Reusable instructions for collecting financial news articles, performing AI-based sentiment analysis, and generating a structured dataset for Power BI.
 
 ### Source Datasets
 
 - [Healthcare 30-Day Financial Returns](Healthcare_30_Day_Returns.csv)
-- [Healthcare Financial News Sentiment](Healthcare_News_Sentiment.csv)
+- [Healthcare Financial News Sentiment](healthcare_financial_news_sentiment_2026-10-19_to_11-17_60_articles.csv)
 
 ## Sources
 
@@ -94,7 +94,7 @@ Financial market data was collected through financial data resources and API-bas
 
 Financial news articles were collected from multiple independent financial news publishers. Individual article sources, publication dates, URLs, sentiment scores, and scoring rationales are documented in the accompanying sentiment dataset.
 
-### AI-Generated Sentiment Analysis
+### Sentiment Analysis
 
 OpenAI's ChatGPT was used to evaluate financial news articles and generate numerical sentiment scores and supporting rationales using standardized agent instructions.
 
